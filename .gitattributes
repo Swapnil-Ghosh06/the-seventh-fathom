@@ -1,0 +1,3 @@
+# Keep the standalone page usable in plain Git and source archives.
+images/** -filter -diff -merge -text
+video/** -filter -diff -merge -text
