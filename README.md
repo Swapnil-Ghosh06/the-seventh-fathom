@@ -34,9 +34,9 @@ They agree on the name. Poseidon.<br><br>
 
 ## ![See It Move](images/leaf1.png)
 
-<p align="center"><a href="video/trailer.mp4"><img src="images/trailer.webp" width="100%" alt="Chapter 1 trailer — Port Solace, the Wayfarer in a squall, a jungle duel and the temple bell"></a></p>
+<p align="center"><a href="https://youtu.be/PxYaS9p4MlA"><img src="images/trailer.webp" width="100%" alt="Chapter 1 trailer — Port Solace, the Wayfarer in a squall, a jungle duel and the temple bell"></a></p>
 
-<p align="center"><a href="video/trailer.mp4"><strong>Watch the Chapter 1 trailer with sound · 1:05</strong></a><br>
+<p align="center"><a href="https://youtu.be/PxYaS9p4MlA"><strong>▶ Watch the Chapter 1 trailer with sound on YouTube · 1:05</strong></a><br>
 <sub>Music · <a href="https://pixabay.com/music/world-ancient-temple-mysterious-ethnic-music-587426/">Ancient Temple Mysterious Ethnic Music</a> by alex-morgan</sub><br>
 <sub>Narration made with elevenlabs.io · Morgana</sub><br>
 <sub>Film paintings · Swapnil Ghosh with Google Gemini</sub></p>
